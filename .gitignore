@@ -1,0 +1,18 @@
+# Sensitive files
+credentials.env
+*.env
+*.log
+
+# Backup files
+backup/
+*.tar.gz
+*.enc
+
+# Sync directory
+sync/
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
