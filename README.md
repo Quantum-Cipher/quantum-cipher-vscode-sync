@@ -1,58 +1,64 @@
-# Quantum Cipher VS Code Sync
+# Eternum Project Hub
 
-A secure, privacy-focused VS Code settings synchronization tool that puts you in control.
+## Overview
+Central repository for the Eternum digital watermarking and verification system.
 
-## What it Does
+## Project Structure
+> eternum/
+> ├── .github/                    # GitHub specific configurations
+> │   └── workflows/              # CI/CD pipelines
+> │
+> ├── website/                    # Main Eternum website
+> │   ├── public/                 # Static assets
+> │   ├── src/                    # Source code
+> │   │   ├── components/         # UI components
+> │   │   ├── pages/             # Route pages
+> │   │   └── styles/            # CSS/styling
+> │   └── package.json           # Dependencies
+> │
+> ├── verifier/                   # Watermarking system
+> │   ├── engine/                # Core verification logic
+> │   ├── api/                   # API endpoints
+> │   ├── tests/                 # Testing suite
+> │   └── config/                # Configuration files
+> │
+> ├── docs/                       # Documentation
+> │   ├── api/                   # API documentation
+> │   ├── setup/                 # Setup guides
+> │   └── security/              # Security practices
+> │
+> ├── scripts/                    # Utility scripts
+> │   ├── setup.sh               # Setup script
+> │   └── deploy.sh              # Deployment script
+> │
+> └── config/                     # Global configuration
+>     ├── security.json          # Security settings
+>     └── environment.json       # Environment variables
 
-1. **Secure Settings Sync**: Safely syncs your VS Code settings using fine-grained access tokens
-2. **Encrypted Backups**: Creates encrypted backups of your settings
-3. **Privacy Controls**: You choose what gets synced and shared
-4. **Access Management**: Separate tokens for different operations (sync, profile, etc.)
+## Components
+1. 🌐 **Website**: Public-facing Eternum platform
+   - Status: In Development
+   - URL: [Coming Soon]
 
-## Key Features
+2. 🔍 **Watermarking Verifier**
+   - Local Testing: `http://localhost:8000/verify`
+   - Production: [Coming Soon]
 
-- 🔐 Fine-grained permission system
-- 🔄 Incremental syncing
-- 🗄️ Encrypted backups
-- 📝 Secure logging
-- 🎛️ Configurable security levels
+## Development Status
+- [x] Initial repository setup
+- [x] Local development environment
+- [ ] GitHub Pages configuration
+- [ ] Custom domain setup
+- [ ] Watermark verifier implementation
 
-## Directory Structure
+## Security
+- Secure verification process
+- Privacy-focused design
+- No data retention
 
-```
-~/quantum-cipher/
-├── sync/           # Synced settings
-├── backup/         # Encrypted backups
-├── logs/           # Secure logs
-└── credentials.env # Access tokens (private)
-
-~/.config/quantum-cipher/
-└── credentials.env # Private configuration
-```
-
-## Security Features
-
-- Separate tokens for different operations
-- Optional encryption for backups
-- Secure logging with sensitive data redaction
-- Strict file permissions
-- Workspace integrity verification
-
-## Getting Started
-
-1. Clone this repository
-2. Generate fine-grained GitHub tokens
-3. Configure credentials.env
-4. Run sync_settings.sh
-
-## Privacy First
-
-- No telemetry
-- No automatic uploads
-- You control what gets shared
-- Local-first approach
+## Contact
+- Project Lead: Eternum
+- Repository: quantum-cipher
 
 ## License
-
-MIT License - Feel free to use and modify!
-
+All rights reserved - Eternum Project 2025
